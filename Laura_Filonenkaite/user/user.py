@@ -24,7 +24,7 @@ import module
 
 # you enter NAME of your DATA file 
 data_dir = Path(__file__).resolve().parent.parent / "data"
-csv_file = data_dir / "trial_3d.csv"  # <-- HERE
+csv_file = data_dir / "real_27-28.csv"  # <-- HERE
 df = pd.read_csv(csv_file)
 
 # you use the functions

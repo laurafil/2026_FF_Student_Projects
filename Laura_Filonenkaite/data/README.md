@@ -16,7 +16,6 @@
 
 correct the tables (units, days)
 draw two graphs for vegetable comparison table
-make clear window for user (to leave modules in another file)
 make tables for serious cases (60) and mid(30); 
 detect foods that make highest influence
 
